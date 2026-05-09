@@ -1,0 +1,11 @@
+groq
+cohere
+google-genai
+fastapi
+uvicorn
+streamlit
+pandas
+matplotlib
+python-dotenv
+aiohttp
+pydantic

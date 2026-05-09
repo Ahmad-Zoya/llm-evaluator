@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+evaluator.db
+.git/
+test_*.py
+check_models.py
